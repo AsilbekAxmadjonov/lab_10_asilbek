@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "978567272614",
+    "project_id": "asilbek-lab10-123",
+    "storage_bucket": "asilbek-lab10-123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978567272614:android:046a20b5089f4f3f0cbc67",
+        "android_client_info": {
+          "package_name": "com.example.lab_10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABFAnPY5dBf4nghqzHeEg0BBoAmne7O1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978567272614:android:0fd669a6d6e9a1af0cbc67",
+        "android_client_info": {
+          "package_name": "com.example.lab_10_asilbek"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABFAnPY5dBf4nghqzHeEg0BBoAmne7O1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

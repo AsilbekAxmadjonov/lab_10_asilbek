@@ -1,0 +1,29 @@
+name: lab_10_asilbek  # <<< YOUR PROJECT NAME IS REQUIRED HERE
+description: A new Flutter project for mobile programming lab.
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`.
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Required fix for the previous error
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # 1. Firebase Dependencies (Required for the lab project)
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.8
+  
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# The rest of the file... (do not include the comment: "# ... rest of the file")
+flutter:
+  uses-material-design: true
